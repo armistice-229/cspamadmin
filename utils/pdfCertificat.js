@@ -168,14 +168,14 @@ doc.moveDown(2);
         });
 
       // "Le Directeur/Directrice"
-      doc.text(`Le Directeur et PO,\nLa Secretaire`, 0, finalY - 10, {
+      doc.text(`Le Directeur`, 0, finalY - 10, {
         align: "right",
         width: doc.page.width - 100
       });
 
       // Nom  souligné
       doc.font("Helvetica-Bold")
-        .text("Remye-Persidas A. ANAGONOU", 0, finalY + 50, {
+        .text("Florentin TOSSOU", 0, finalY + 50, {
           align: "right",
           width: doc.page.width - 100,
           underline: true
